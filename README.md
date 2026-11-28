@@ -16,6 +16,8 @@ Aplico **Python e IA à operação (AIOps)** para reduzir o ruído de alertas e 
 
 Cada domínio tem um repositório próprio, com a lista de competências, notas e laboratórios. A ordem segue a minha trajetória, da infraestrutura até a IA: cada trilha se apoia nas anteriores. O conteúdo é adicionado aos poucos.
 
+**Lições interativas, com terminal e desafios:** [antdelojpe.github.io](https://antdelojpe.github.io)
+
 | # | Domínio | O que cobre | Pré-requisito | Repositório |
 | ---: | --- | --- | --- | --- |
 | 1 | **DevOps** | Contêineres, Kubernetes, Terraform, CI/CD e GitOps | Porta de entrada | [devops](https://github.com/antdelojpe/devops) |
