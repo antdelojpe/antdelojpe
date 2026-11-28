@@ -1,6 +1,6 @@
 ![Capa futurista com uma plataforma de nuvem conectada a um núcleo de IA](./assets/capa-github.jpg)
 
-<h1 align="center">SRE · DevOps · Platform Engineering · AI Engineer</h1>
+<h1 align="center">DevOps | Site Reliability Engineer | Platform Engineering | AIOps | AI Engineer</h1>
 
 ## Atuação
 
