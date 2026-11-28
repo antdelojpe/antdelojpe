@@ -8,7 +8,7 @@ Sou entusiasta de plataformas em nuvem e inteligência artificial. Estudo em pú
 
 ## Atuação
 
-Meu foco é tornar plataformas em nuvem mais confiáveis, automatizadas e observáveis. Tenho experiência com **Kubernetes em produção no Google Cloud**, infraestrutura como código com **Terraform** e entregas contínuas com **GitHub Actions** e **Argo CD**.
+Meu foco é tornar plataformas em nuvem mais confiáveis, automatizadas e observáveis. Tenho experiência com **Kubernetes em produção no Google Cloud** e também já atuei em ambientes **AWS e Azure**. Trabalho com infraestrutura como código usando **Terraform** e com entregas contínuas usando **GitHub Actions** e **Argo CD**.
 
 Aplico **Python e IA à operação (AIOps)** para reduzir o ruído de alertas e agilizar a resposta a incidentes.
 
