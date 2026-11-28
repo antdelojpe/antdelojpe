@@ -1,6 +1,10 @@
 ![Capa futurista com uma plataforma de nuvem conectada a um núcleo de IA](./assets/capa-github.jpg)
 
-<h1 align="center">DevOps | Site Reliability Engineer | Platform Engineering | AIOps | AI Engineer</h1>
+<h1 align="center">Engenharia de plataforma, confiabilidade e IA</h1>
+
+<p align="center"><strong>DevOps · Site Reliability Engineer · Platform Engineering · AIOps · AI Engineer</strong></p>
+
+Sou entusiasta de plataformas em nuvem e inteligência artificial. Estudo em público e compartilho o que aprendo para ajudar outras pessoas a construir plataformas confiáveis e desenvolver soluções de IA para quem usa e opera essas plataformas.
 
 ## Atuação
 
