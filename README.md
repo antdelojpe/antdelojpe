@@ -1,4 +1,4 @@
-# SRE · DevOps · Platform Engineering
+# SRE · DevOps · Platform Engineering · AI Engineer
 
 Meu foco é tornar plataformas em nuvem mais confiáveis, automatizadas e observáveis. Tenho experiência com Kubernetes em produção no Google Cloud, infraestrutura como código com Terraform e entregas contínuas com GitHub Actions e Argo CD.
 
