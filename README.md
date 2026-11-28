@@ -12,6 +12,16 @@ Meu foco é tornar plataformas em nuvem mais confiáveis, automatizadas e observ
 
 Aplico **Python e IA à operação (AIOps)** para reduzir o ruído de alertas e agilizar a resposta a incidentes.
 
-## Projeto em destaque
+## Trilhas de estudo
 
-**[ia-platform-engineer](https://github.com/antdelojpe/ia-platform-engineer)** é meu projeto público para compartilhar anotações, exemplos e laboratórios de engenharia de plataforma, confiabilidade e IA aplicada à operação.
+Cada domínio tem um repositório próprio, com a lista de competências, notas e laboratórios. O conteúdo é adicionado aos poucos.
+
+| Domínio | O que cobre | Repositório |
+| --- | --- | --- |
+| **DevOps** | Contêineres, Kubernetes, Terraform, CI/CD e GitOps | [devops](https://github.com/antdelojpe/devops) |
+| **Site Reliability Engineer** | SLOs, observabilidade, incidentes e resiliência | [site-reliability-engineer](https://github.com/antdelojpe/site-reliability-engineer) |
+| **Platform Engineering** | Plataformas internas, catálogo, Golden Paths e autosserviço | [platform-engineering](https://github.com/antdelojpe/platform-engineering) |
+| **AIOps** | IA aplicada à operação, alertas e triagem de incidentes | [aiops](https://github.com/antdelojpe/aiops) |
+| **AI Engineer** | LLMs, RAG, agentes, avaliação e segurança | [ai-engineer](https://github.com/antdelojpe/ai-engineer) |
+
+**Base de todas as trilhas:** [software-engineering](https://github.com/antdelojpe/software-engineering) reúne design de software, APIs, testes e sistemas distribuídos, a fundação para construir plataformas.
