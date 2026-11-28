@@ -1,13 +1,7 @@
-# IA e engenharia de plataforma
+# SRE · DevOps · Platform Engineering
 
-Estudo como criar plataformas internas que simplificam o trabalho de quem desenvolve software. Também exploro como a IA pode ajudar a encontrar documentação, entender serviços e automatizar tarefas repetitivas.
+Meu foco é tornar plataformas em nuvem mais confiáveis, automatizadas e observáveis. Tenho experiência com Kubernetes em produção no Google Cloud, infraestrutura como código com Terraform e entregas contínuas com GitHub Actions e Argo CD.
 
-## O que estou estudando
+Aplico automação com Python e IA à operação (AIOps) para reduzir o ruído de alertas e agilizar a resposta a incidentes.
 
-- **Plataformas internas de desenvolvimento** — catálogos de serviços, templates e fluxos de autosserviço.
-- **Infraestrutura e confiabilidade** — infraestrutura como código, CI/CD e observabilidade.
-- **IA aplicada a plataformas** — assistentes para consultar documentação e apoiar fluxos de desenvolvimento.
-
-## Projeto em destaque
-
-No [ia-platform-engineer](https://github.com/antdelojpe/ia-platform-engineer), vou reunir anotações, exemplos práticos e laboratórios para quem também quer estudar esses temas.
+No [ia-platform-engineer](https://github.com/antdelojpe/ia-platform-engineer), vou compartilhar anotações, exemplos e laboratórios sobre engenharia de plataforma, confiabilidade e IA aplicada à operação.
