@@ -1,20 +1,33 @@
 ![Capa futurista com uma plataforma de nuvem conectada a um núcleo de IA](./assets/capa-github.jpg)
 
-<h1 align="center">Engenharia de plataforma, confiabilidade e IA</h1>
+<h1 align="center">Antonio Delfim</h1>
 
-<p align="center"><strong>DevOps · Site Reliability Engineer · Software Engineering · Platform Engineering · AIOps · AI Engineer</strong></p>
+<p align="center"><strong>DevOps Engineer | SRE | Platform Engineer</strong><br>
+GCP, AWS, Kubernetes e Terraform | GitOps, Observabilidade e AIOps</p>
 
-Sou entusiasta de plataformas em nuvem e inteligência artificial. Estudo em público e compartilho o que aprendo para ajudar outras pessoas a construir plataformas confiáveis e desenvolver soluções de IA para quem usa e opera essas plataformas.
+<p align="center">Recife, Pernambuco, Brasil · <a href="https://www.linkedin.com/in/antonio-delfim/">LinkedIn</a> · <a href="https://antdelojpe.github.io">Lições interativas</a></p>
 
-## Atuação
+Profissional de DevOps, SRE e Platform Engineering com cerca de 18 anos em TI. Trabalho para tornar plataformas em nuvem mais confiáveis, automatizadas e observáveis — do provisionamento à resposta a incidentes.
 
-Meu foco é tornar plataformas em nuvem mais confiáveis, automatizadas e observáveis. Tenho experiência com **Kubernetes em produção no Google Cloud** e também já atuei em ambientes **AWS e Azure**. Trabalho com infraestrutura como código usando **Terraform** e com entregas contínuas usando **GitHub Actions** e **Argo CD**.
+Tenho experiência com **Kubernetes em produção no Google Cloud** e atuação também em ambientes **AWS e Azure**. Trabalho com infraestrutura como código usando **Terraform** e com entregas contínuas usando **GitHub Actions** e **Argo CD**. Em observabilidade, trabalho com **Datadog, Prometheus, Grafana e Loki**; aplico **Python e IA à operação (AIOps)** para reduzir o ruído de alertas e agilizar o diagnóstico e a resposta a incidentes.
 
-Aplico **Python e IA à operação (AIOps)** para reduzir o ruído de alertas e agilizar a resposta a incidentes.
+## Stack
 
-## Trilhas de estudo
+- **Cloud:** GCP, AWS e Azure
+- **Plataforma:** Kubernetes/GKE, Docker e Helm
+- **IaC e GitOps:** Terraform, GitHub Actions e Argo CD
+- **Observabilidade:** Datadog, Prometheus, Grafana e Loki
+- **Linguagens:** Python e C#/.NET
 
-Cada domínio tem um repositório próprio, com a lista de competências, notas e laboratórios. A ordem segue a minha trajetória, da infraestrutura até a IA: cada trilha se apoia nas anteriores. O conteúdo é adicionado aos poucos.
+## Foco atual
+
+- Observabilidade e AIOps na prática: métricas, logs e traces correlacionados, SLOs e alertas acionáveis
+- Fortalecimento em AWS, com preparação para a AWS Certified Solutions Architect – Associate (SAA-C03)
+- Oportunidades remotas em DevOps, SRE e Platform Engineering
+
+## Trilhas e laboratórios
+
+Cada domínio tem um repositório próprio, com lista de competências, notas e laboratórios. A ordem segue a minha trajetória, da infraestrutura até a IA: cada trilha se apoia nas anteriores. O conteúdo é adicionado aos poucos.
 
 **Lições interativas, com terminal e desafios:** [antdelojpe.github.io](https://antdelojpe.github.io)
 
