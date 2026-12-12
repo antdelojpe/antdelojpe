@@ -40,9 +40,9 @@ Cada domínio tem um repositório próprio, com lista de competências, notas e 
 | 5 | **AIOps** | IA aplicada à operação, alertas e triagem de incidentes | 2, 3 | [aiops](https://github.com/antdelojpe/aiops) |
 | 6 | **AI Engineer** | LLMs, RAG, agentes, avaliação e segurança | 3 (recomendado: 5) | [ai-engineer](https://github.com/antdelojpe/ai-engineer) |
 
-## Contribuições Open Source (CNCF)
+## Contribuições Open Source
 
-Estou contribuindo com projetos da CNCF ligados a observabilidade e plataformas, começando pelo **OpenTelemetry** e pelo **Prometheus**. Os planos e as notas ficam em [cncf-projetos](https://github.com/antdelojpe/cncf-projetos).
+Contribuo com projetos ligados a Kubernetes, observabilidade e plataformas. Os planos e as notas de estudo — incluindo OpenTelemetry, Prometheus e Argo — ficam em [cncf-projetos](https://github.com/antdelojpe/cncf-projetos).
 
-- **OpenTelemetry:** [PRs mergeados](https://github.com/pulls?q=is%3Apr+author%3Aantdelojpe+org%3Aopen-telemetry+is%3Amerged) · [PRs abertos](https://github.com/pulls?q=is%3Apr+author%3Aantdelojpe+org%3Aopen-telemetry+is%3Aopen)
-- **Prometheus:** [PRs mergeados](https://github.com/pulls?q=is%3Apr+author%3Aantdelojpe+org%3Aprometheus+is%3Amerged)
+- **runtime-conditions-crd:** [PR mergeado](https://github.com/runtimeconditions/runtime-conditions-crd/pull/7) com testes de admissão de CRD em cluster KinD no CI
+- **Kubernetes website:** [PR aberto](https://github.com/kubernetes/website/pull/59841) com a localização pt-BR da página de node autoscaling
